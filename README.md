@@ -68,3 +68,4 @@ O total foi de: R$ 93,50
 - Validação de entrada com `while True` e `try/except`
 - Cálculo de desconto por faixa de quantidade
 - Formatação de valores em reais
+- ## exercício da faculdade uninter
